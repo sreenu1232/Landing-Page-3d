@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "image": "item-1.png",
+    "title": "Scan the QR Code of the Asset and quickly access information"
+  },
+  {
+    "id": 2,
+    "image": "item-2.png",
+    "title": "Add notes about any procurement options for the given supply / consumable"
+  },
+  {
+    "id": 3,
+    "image": "item-3.png",
+    "title": "View details of the assets including the model, Slno, location, status and other critical information"
+  },
+  {
+    "id": 4,
+    "image": "item-4.png",
+    "title": "Allow the user to attach documents, quick user guide, warranty, L&A reports, inspection reports, and more"
+  },
+  {
+    "id": 5,
+    "image": "item-5.png",
+    "title": "Look up the consumables inventory information the from a life cycle standpoint"
+  },
+  {
+    "id": 6,
+    "image": "item-6.png",
+    "title": "Allow the user to change the status from a life cycle standpoint"
+  }
+]
